@@ -1,83 +1,166 @@
-# 장우원 | Backend Developer
+<div align="center">
 
-> **Java · Spring Boot · JPA** 백엔드와 **Python 기반 AI(LLM · Vision)** 를 함께 다루는 개발자입니다.
-> 웹에이전시에서 3년간 결제 · ERP · SOAP 연동과 서버 운영까지 직접 수행했고,
-> 그 경험 위에 새로운 스택을 얹어 **AI를 서비스의 기능으로 설계하는 백엔드**로 확장하고 있습니다.
->
-> 교육 과정을 **최우수상**으로 수료했고, 4인 AI 팀 프로젝트에서 **PL(팀장)** 으로 아키텍처와 DB 스키마를 설계했고,
-> 직접 기획 · 개발 · 배포해 **실제 운영 중인 서비스(유형숲)** 도 있습니다.
+# 장우원 · Backend Developer
 
-📧 dndnjs6918@naver.com ・ 📱 010-9699-6918 ・ 📍 서울 관악구
+**Java · Spring Boot 백엔드** 와 **Python 기반 AI(LLM · Vision)** 를 함께 다루는 개발자
+
+웹에이전시 3년 실무 위에, AI를 서비스의 기능으로 설계하는 백엔드로 확장하고 있습니다.
+
+<br>
+
+<img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white"/>
+<img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/YOLOv5-00FFFF?style=flat-square&logo=yolo&logoColor=black"/>
+<br>
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
+
+<br><br>
+
+| 💼 실무 | 🏗️ 신규 구축 | 🔧 운영 · 유지보수 | 👥 팀 프로젝트 | 🌳 운영 중 서비스 | 🏆 교육 과정 |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| **3년** | **20여 건** | **150여 개사** | **PL(팀장)** | **유형숲** | **최우수상** |
+
+📧 dndnjs6918@naver.com ・ 📍 서울 관악구
+
+</div>
 
 ---
 
-## 📌 한눈에 보기
+## 📑 목차
 
-| 구분 | 프로젝트 | 핵심 기술 | 역할 |
-|---|---|---|---|
-| **AI 팀 프로젝트** | [알리미오](#-ai-팀-프로젝트--알리미오allimio--무인매장-cctv-실시간-ai-관제-시스템) — 무인매장 CCTV 실시간 AI 관제 | Spring Boot · FastAPI · YOLOv5 · Jetson · LangGraph · RAG · Kubernetes | **PL(팀장)** · 설계 총괄 · 엣지 AI 단독 |
-| **운영 중인 개인 서비스** | [유형숲](#-운영-중인-개인-서비스--유형숲-foresttypecokr) — 유형 · 궁합 · 퀴즈 테스트 플랫폼 | Spring Boot 3.5 · React 19 · Oracle · Nginx · Docker · GitHub Actions | **1인 기획 · 개발 · 배포 · 운영** |
-| **개인 프로젝트** | [CLIMB:ON](#-개인-프로젝트--climbon--클라이밍-암장-검색--커뮤니티--스토어) — 클라이밍 암장 검색 · 커뮤니티 · 스토어 | Spring Boot · React · FastAPI · LangChain · JWT · 토스페이먼츠 | 1인 개발 (3-티어 전체) |
-| **실무 — 커머스** | [SEKMALL](#-sekmall--b2b-쇼핑몰-구축) (B2B) / [더푸짐](#-더푸짐--b2c-쇼핑몰-구축) (B2C) | PHP · MySQL · 이카운트 ERP · 카카오 알림톡 | 메인 단독 |
-| **실무 — 교육** | [스펙트럼KU](#-스펙트럼ku--교육-플랫폼--국내외-결제) / [명지전문대 KBO 야구심판](#-명지전문대-kbo-야구심판-양성과정--교육-플랫폼) | PHP · 이니시스 · PayPal | 메인 |
-| **실무 — 대규모 회원** | [한국심리학회](#-한국심리학회--회원--회비--결제-시스템) (회원 5~6만) | PHP · MySQL · 결제 API | 서브 |
-| **실무 — 외부 연동** | [티케이엘리베이터 IGAD](#-티케이엘리베이터코리아-igad--soap-기반-cad-연동) | PHP 8.3 · SOAP | 담당 |
-| **운영** | [유지보수 150여 개사 / 300여 개 도메인](#-유지보수-담당-사이트) | Linux · Apache · PHP 5.x~8.3 | 담당 |
+| | 섹션 | 한 줄 요약 |
+|:---:|---|---|
+| 🤖 | [AI 팀 프로젝트 — 알리미오](#allimio) | 무인매장 CCTV 실시간 AI 관제 · **PL** · 엣지 AI 단독 개발 |
+| 🌳 | [운영 중인 서비스 — 유형숲](#foresttype) | 테스트 플랫폼 · **1인 기획부터 운영까지** · 서비스 중 |
+| 🧗 | [개인 프로젝트 — CLIMB:ON](#climbon) | 암장 검색 · 커뮤니티 · 스토어 · AI · **1인 3-티어 개발** |
+| 💼 | [실무 프로젝트](#work) | 쇼핑몰 · 교육 · 학회 · SOAP 연동 대표 6건 |
+| 🔧 | [유지보수 담당 사이트](#maintenance) | 150여 개사 / 300여 개 도메인 |
+| 🛠️ | [기술 스택](#stack) · [교육 · 수상 · 자격증](#edu) | |
 
-> ⚠️ 실무 프로젝트는 **고객사 자산이라 소스를 공개할 수 없어**, 담당 업무와 설계 의도 중심으로 정리했습니다.
+> [!NOTE]
+> 실무 프로젝트는 **고객사 자산이라 소스를 공개할 수 없어**, 담당 업무와 설계 의도 중심으로 정리했습니다.
 > 유형숲은 운영 중인 서비스라 저장소를 비공개로 두고 있으며, 팀 프로젝트와 CLIMB:ON은 저장소 링크에서 코드를 확인할 수 있습니다.
 
 ---
 
-## 🛠️ 기술 스택
+<a id="allimio"></a>
 
-### 현재 주력 — Backend + AI
+## 🤖 AI 팀 프로젝트 — 알리미오(allimio)
+### 무인매장 CCTV 실시간 AI 관제 시스템
 
-| 구분 | 내용 |
-|---|---|
-| **Backend** | Java 17 · 21, Spring Boot 3.5, Spring Data JPA, Spring Security, JWT, Redis, Oracle, FastAPI |
-| **Frontend** | React 19, TypeScript, Vite, Zustand, Axios |
-| **AI / LLM** | Python, OpenAI API, Ollama, LangChain, LangGraph, RAG(ChromaDB), Prompt Engineering |
-| **Vision / Edge AI** | YOLOv5, OpenCV, PyTorch, NVIDIA Jetson Nano, 객체 추적기 직접 구현 |
-| **모델 운영** | H200 GPU 서버에 모델 직접 설치 · 설정 후 서빙, LLM 제공자 전환 구조(Ollama ↔ OpenAI) |
-| **DevOps** | Docker, Docker Compose, Kubernetes(minikube), GitHub Actions(CI/CD), GHCR, Nginx(HTTPS), 가비아 클라우드(VPC · 서버 · 스토리지) |
-| **설계 · 리딩** | 요구사항 정의, ERD 설계, 도메인 분리, 팀 역할 분담, Agile 기반 일정 관리 |
-
-### 실무 기반 — 웹 서비스 개발 · 운영 3년
-
-| 구분 | 내용 |
-|---|---|
-| **Backend** | PHP 5.x ~ 8.3, MySQL, REST API, SOAP |
-| **Frontend** | JavaScript, jQuery, AJAX, HTML5, CSS3 |
-| **Server** | Linux, Apache, SSL 인증서, 서버 운영 · 장애 대응 (20여 대) |
-| **결제** | 이니시스, 토스페이, PayPal |
-| **ERP** | 이카운트 ERP, SAP ERP |
-| **인증 / 알림 / 통계** | 네이버 · 카카오 로그인, 카카오 알림톡, SMS, Google Analytics Data API |
-
----
-
-## 🤖 AI 팀 프로젝트 — 알리미오(allimio) : 무인매장 CCTV 실시간 AI 관제 시스템
-
-> **역할: PL(팀장) · 아키텍처 및 DB 설계 총괄 · 매장/CCTV 관제 도메인 · 엣지 AI 단독 개발**
-> 4인 팀 · 2026
+> **역할 : PL(팀장) · 아키텍처 및 DB 설계 총괄 · 매장/CCTV 관제 도메인 · 엣지 AI 단독 개발**
+> 4인 팀 · 2026.07 ~ 2026.10
 
 무인 매장의 CCTV 영상을 AI가 실시간 분석해 **폭행 · 기물파손 · 쓰러짐(응급) · 무단침입 · 장시간체류 · 화재**
 6종의 이상 상황을 감지하고, 관리자에게 즉시 알리는 관제 서비스입니다.
 
-### 저장소
-
 | 저장소 | 구성 | 참여 |
-|---|---|---|
+|---|---|:---:|
 | [team2_react_v1](https://github.com/eong98/team2_react_v1) | 프론트엔드 (React 19 · TypeScript · Vite · Zustand) | 4명 |
 | [team2_jpa_v1](https://github.com/eong98/team2_jpa_v1) | 비즈니스 백엔드 (Spring Boot · JPA · Oracle · JWT · Redis) | 4명 |
 | [team2_fastapi_v1](https://github.com/eong98/team2_fastapi_v1) | AI 서버 (FastAPI · LangChain · LangGraph · ChromaDB) | 4명 |
 | [team2_jetson](https://github.com/eong98/team2_jetson) | 엣지 디바이스 추론 (Jetson Nano · YOLOv5) | **단독 개발** |
 
+#### ✨ 핵심 성과
+
+| 무엇을 | 어떻게 | 결과 |
+|---|---|---|
+| **전송량 · GPU 부하** | 엣지에서 1차 확정, 애매한 프레임만 서버에서 재판정하는 2단계 구조 설계 | 전체 영상 전송 없이 이벤트 판정 |
+| **엣지 실시간성** | 640 입력에서 추적이 끊기던 문제를 입력 크기 조정으로 개선 | **약 4fps → 약 8fps** |
+| **팀 개발 효율** | 착수 전 전 도메인 통합 ERD · 테이블 정의서 확정 | 스키마 변경으로 인한 **재작업 0** |
+| **배포** | GitHub Actions → GHCR → Kubernetes, 실패 시 자동 롤백 | `main` push만으로 배포 |
+
+---
+
+### 🎥 AI 파이프라인 — 엣지 + 서버 2단계 판단 구조
+
+**해결할 문제** — 모든 CCTV 영상을 서버로 보내 분석하면 네트워크 비용과 GPU 부하가 매장 수에 비례해 증가합니다.
+반대로 엣지 디바이스에서만 판단하면 Jetson Nano의 연산 성능상 정확도가 떨어집니다.
+그래서 **판단 난이도에 따라 처리 위치를 나눴습니다.**
+
+```mermaid
+flowchart LR
+    CAM["📷 CCTV"] -->|RTSP / USB| JET["Jetson Nano<br/>YOLOv5 + 직접 구현 추적기"]
+    JET -->|"명확한 이벤트<br/>(침입 · 체류 · 입퇴장)"| SPRING["Spring Boot<br/>CCTV_ISSUE 저장"]
+    JET -->|"애매한 이벤트<br/>(프레임 이미지만)"| AI["FastAPI + H200<br/>AI 재검토"]
+    AI -->|최종 확정| SPRING
+    SPRING -->|WebSocket| DASH["🖥️ 관제 대시보드<br/>(React)"]
+```
+
+| 단계 | 처리 위치 | 내용 |
+|---|---|---|
+| **① 탐지 · 추적** | Jetson Nano | YOLOv5로 사람을 탐지하고, **직접 구현한 추적기**로 `track_id` 를 부여해 입장 · 퇴장을 구분 |
+| **② 1차 판단 (확정)** | Jetson Nano | 입장/퇴장(`CCTV_VISITOR`), 영업시간 외 무단침입, 장시간체류처럼 **규칙으로 확정 가능한 이벤트는 엣지에서 유형코드까지 확정**해 서버로 전송 |
+| **③ 2차 판단 (재확인)** | H200 GPU 서버 | 쓰러짐 · 폭행 후보는 **해당 프레임 이미지만** 서버로 전송, AI가 실제 화면을 보고 최종 확정 → 오탐 저감 |
+| **④ 저장 · 알림** | Spring Boot | 확정된 이벤트를 `CCTV_ISSUE` 에 저장하고 **WebSocket** 으로 관리자에게 실시간 알림 |
+
+> [!TIP]
+> 전체 영상을 서버로 보내지 않고 **"확정 가능한 건 엣지에서, 애매한 것만 이미지로 서버에"** 로 나눈 것이 이 설계의 핵심입니다.
+
+<details>
+<summary><b>🔍 왜 YOLOv5인가 · 왜 추적기를 직접 구현했나</b></summary>
+
+<br>
+
+**모델 선정 — 왜 YOLOv5 인가**
+
+Jetson Nano는 연산 성능과 메모리가 제한적이라, 모델 크기가 곧 실시간 처리 가능 여부를 결정합니다.
+상위 버전 대비 **YOLOv5(s 모델)가 더 가볍고 Jetson 환경에서의 레퍼런스와 배포 자료가 풍부**했으며,
+이 프로젝트에서 필요한 것은 세밀한 분류가 아니라 **사람 탐지와 추적** 이었기 때문에
+YOLOv5로도 목표 정확도를 충분히 확보할 수 있다고 판단해 채택했습니다.
+정밀 판정이 필요한 쓰러짐 · 폭행은 어차피 서버 단 2차 판정으로 넘기는 구조이므로,
+엣지 모델은 **가볍고 안정적으로 계속 도는 것**이 더 중요하다고 보았습니다.
+
+**추적기를 직접 구현한 이유**
+
+같은 이유로 추적기도 외부 라이브러리 대신 **IOU 매칭 + 속도 예측 + 짧은 미탐지 허용** 만 갖춘 가벼운 추적기를 직접 작성했습니다.
+무인 매장은 동시에 화면에 잡히는 사람 수가 적어, 무거운 추적 알고리즘보다 Jetson에서 프레임을 놓치지 않는 쪽이 판정 정확도에 더 중요했습니다.
+
+**입력 크기 조정으로 실시간성 확보**
+
+640 입력에서는 약 4fps로 추적이 끊기는 문제가 있어, 입력 크기를 조정해 약 8fps까지 개선했습니다.
+
+</details>
+
+---
+
+### 💬 매뉴얼 기반 RAG 챗봇 — 팀원과 공동 작업
+
+> 챗봇 상담 도메인 담당 팀원이 구현을 주도했고, 코드를 함께 보며 작업해 전체 흐름을 이해했습니다.
+
+```mermaid
+flowchart LR
+    DOC["📄 매뉴얼 파일"] -->|BGE-M3 임베딩| VDB[("벡터 저장소")]
+    USER["👤 사용자"] <-->|WebSocket 실시간 대화| BOT["챗봇 (LLM)"]
+    BOT -->|유사 문단 검색| VDB
+    BOT -->|Tool Calling| MENU["메뉴 추천 → 해당 기능 연결"]
+```
+
+- **RAG** — 매뉴얼을 **BGE-M3** 임베딩 모델로 벡터화해 저장하고, 질문과 가까운 내용을 검색해 LLM 답변의 근거로 사용
+- **자동 구성** — 매뉴얼만 등록하면 별도 개발 없이 챗봇이 구성
+- **실시간 대화** — 사용자와의 대화를 **WebSocket** 으로 주고받도록 구성
+- **Tool Calling** — 질문에 맞는 메뉴를 추천하고 해당 기능까지 이어지도록 자동화
+
 ---
 
 ### 👤 PL(팀장) — 설계 총괄 및 팀 리딩
 
-프로젝트 기획부터 아키텍처 확정, 팀원 역할 분담, 기술 지원까지 팀 리딩 전반을 담당했습니다.
+<details>
+<summary><b>펼쳐 보기 — 기획 · 아키텍처 · 통합 DB · 역할 분담</b></summary>
+
+<br>
 
 **1. 서비스 기획 및 주제 선정**
 - 무인점포 절도 신고 건수 추이(2021년 3,514건 → 2025년 11,015건, 경찰청 집계), 한국소비자원 실태조사, 실제 사건 사례를 조사해 **문제 정의와 서비스 필요성을 근거 기반으로 정리**
@@ -107,61 +190,26 @@
 - 팀원들이 처음 다루는 **Spring Boot · JPA 연관관계 매핑, REST API 설계, Git 브랜치 전략** 등에 대해 수시로 기술 지원 진행
 - Agile 기반으로 일정을 관리하고, 통합과 Kubernetes 배포 자동화까지 담당
 
+</details>
+
 ---
-
-### 🎥 AI 파이프라인 설계 — 엣지 + 서버 2단계 판단 구조
-
-**해결할 문제** — 모든 CCTV 영상을 서버로 보내 분석하면 네트워크 비용과 GPU 부하가 매장 수에 비례해 증가합니다.
-반대로 엣지 디바이스에서만 판단하면 Jetson Nano의 연산 성능상 정확도가 떨어집니다.
-
-**설계한 구조** — 판단 난이도에 따라 처리 위치를 나눴습니다.
-
-```
-[ CCTV ] ─RTSP/USB─> [ Jetson Nano ]  ──명확한 이벤트──>  [ Spring Boot ]  ──WebSocket──> [ 관제 대시보드 ]
-                     YOLOv5 + 추적기                       CCTV_ISSUE 저장               (React)
-                        track_id 부여                            ▲
-                            │                                    │
-                            └──애매한 이벤트(프레임 이미지)──> [ FastAPI + H200 ] ──최종 확정──┘
-                                                               AI 재검토
-```
-
-| 단계 | 처리 위치 | 내용 |
-|---|---|---|
-| **① 탐지 · 추적** | Jetson Nano | YOLOv5로 사람을 탐지하고, **직접 구현한 추적기**로 `track_id` 를 부여해 입장 · 퇴장을 구분 |
-| **② 1차 판단 (확정)** | Jetson Nano | 입장/퇴장(`CCTV_VISITOR`), 영업시간 외 무단침입, 장시간체류처럼 **규칙으로 확정 가능한 이벤트는 엣지에서 유형코드까지 확정**해 서버로 전송 → 영상 전송량 · 서버 부하 대폭 절감 |
-| **③ 2차 판단 (재확인)** | H200 GPU 서버 | 쓰러짐 · 폭행 후보는 **해당 프레임 이미지만** 서버로 전송, AI가 실제 화면을 보고 최종 확정 → 오탐 저감 |
-| **④ 저장 · 알림** | Spring Boot | 확정된 이벤트를 `CCTV_ISSUE` 에 저장하고 **WebSocket** 으로 관리자에게 실시간 알림 |
-
-> 💡 전체 영상을 서버로 보내지 않고 **"확정 가능한 건 엣지에서, 애매한 것만 이미지로 서버에"** 로 나눈 것이 이 설계의 핵심입니다.
-
-**모델 선정 — 왜 YOLOv5 인가**
-
-Jetson Nano는 연산 성능과 메모리가 제한적이라, 모델 크기가 곧 실시간 처리 가능 여부를 결정합니다.
-상위 버전 대비 **YOLOv5(s 모델)가 더 가볍고 Jetson 환경에서의 레퍼런스와 배포 자료가 풍부**했으며,
-이 프로젝트에서 필요한 것은 세밀한 분류가 아니라 **사람 탐지와 추적** 이었기 때문에
-YOLOv5로도 목표 정확도를 충분히 확보할 수 있다고 판단해 채택했습니다.
-정밀 판정이 필요한 쓰러짐 · 폭행은 어차피 서버 단 2차 판정으로 넘기는 구조이므로,
-엣지 모델은 **가볍고 안정적으로 계속 도는 것**이 더 중요하다고 보았습니다.
-
-**추적기를 직접 구현한 이유**
-
-같은 이유로 추적기도 외부 라이브러리 대신 **IOU 매칭 + 속도 예측 + 짧은 미탐지 허용** 만 갖춘 가벼운 추적기를 직접 작성했습니다.
-무인 매장은 동시에 화면에 잡히는 사람 수가 적어, 무거운 추적 알고리즘보다 Jetson에서 프레임을 놓치지 않는 쪽이 판정 정확도에 더 중요했습니다.
 
 ### 🚀 배포 자동화 — Docker + Kubernetes(minikube) + GitHub Actions (직접 구성)
 
 프론트와 백엔드를 컨테이너로 만들어 서버의 Kubernetes(minikube)에 올리고, `main` 에 push하면 배포까지 자동으로 진행되도록 구성했습니다.
 
+```mermaid
+flowchart LR
+    PUSH["git push (main)"] --> GA["GitHub Actions<br/>① Docker 이미지 빌드"]
+    GA -->|"② 태그 = 커밋 SHA"| GHCR["GHCR"]
+    GHCR -->|"③ SSH → kubectl apply"| K8S["minikube<br/>allimio-web · allimio-api"]
+    K8S -.->|"5분 내 미기동 시<br/>rollout undo"| GA
 ```
-git push(main) ──▶ GitHub Actions
-                     ① Docker 이미지 빌드 (Spring: Gradle bootWar / React: Vite build)
-                     ② GHCR에 업로드 (태그 = 커밋 SHA)
-                     ③ SSH 접속 → kubectl apply → 롤아웃 확인, 실패 시 이전 버전으로 자동 되돌림
-                     ▼
-서버  Nginx ──▶ minikube (namespace allimio)
-                  ├─ allimio-web : Nginx + React 빌드 결과
-                  └─ allimio-api : Spring Boot
-```
+
+<details>
+<summary><b>🔍 배포 설정 상세</b></summary>
+
+<br>
 
 - **이미지 태그를 커밋 SHA로** — 어떤 커밋이 떠 있는지 바로 확인할 수 있고, 문제 시 특정 버전으로 되돌리기 쉽도록 구성
 - **실패하면 자동 롤백** — 새 Pod가 5분 안에 정상 기동하지 않으면 `rollout undo` 로 이전 버전 복구 후 배포를 실패 처리
@@ -170,48 +218,46 @@ git push(main) ──▶ GitHub Actions
 - **업로드 파일 유지** — 컨테이너가 바뀌어도 첨부 파일이 남도록 서버 폴더를 노드에 상시 마운트(systemd)
 - 같은 서버에서 운영 중인 다른 서비스(유형숲)의 Nginx 설정은 건드리지 않고 포트를 분리해 공존
 
+</details>
+
+---
+
 ### 🛠️ 직접 구현한 부분
 
-**엣지 AI (단독 개발)**
-- **YOLOv5s** 기반 사람 탐지, 직접 구현한 추적기로 다중 객체 추적 및 `track_id` 관리
-- **NVIDIA Jetson Nano** 환경 세팅, OpenCV 기반 영상 처리
-- 폭행 · 쓰러짐 · 무단침입 · 장시간체류는 추적 결과 기반 규칙으로, 기물파손 · 화재는 장면 기반 규칙으로 판정
-- 방문객 입장/퇴장 집계, 감지 결과를 AI 서버 API로 전송
+| 영역 | 내용 |
+|---|---|
+| **엣지 AI (단독)** | YOLOv5s 사람 탐지, 직접 구현한 추적기로 다중 객체 추적 · `track_id` 관리, Jetson Nano 환경 세팅, OpenCV 영상 처리. 폭행 · 쓰러짐 · 무단침입 · 장시간체류는 추적 결과 기반 규칙으로, 기물파손 · 화재는 장면 기반 규칙으로 판정. 방문객 입장/퇴장 집계, 감지 결과를 AI 서버 API로 전송 |
+| **AI 서버 · 모델 서빙** | H200 GPU 서버에 모델을 직접 설치 · 설정하고 서빙 환경 구성. FastAPI로 이슈 접수 API 구성, CCTV 이슈를 AI가 다시 검토하는 **AI 검토(Agent)** 기능 개발 — JSON 응답 검증, 도구 호출 상한, 반복 호출 차단, 최종 판단은 사람이 |
+| **관제 도메인** | 매장 · CCTV 등록/관리, CCTV 이슈 · 방문객 목록, 이상행동 유형코드 관리, 매장 캘린더(FullCalendar), 관리자/매장 메뉴 관리(드래그앤드롭 정렬, 사이드바를 DB 메뉴로 동적 구성) |
+| **점주 대시보드** | 일별 · 시간대별 방문객, 일별 이슈, 유형별 이슈 비율 차트. 회원번호를 요청 파라미터가 아닌 쿠키 JWT에서 추출해 **다른 매장 데이터 조회(IDOR)를 차단** |
+| **관제 UI** | 정상(그린) · 주의(앰버) · 위험(레드) 3단계 상태 체계, 데스크톱/모바일 반응형 |
+| **배포** | Dockerfile, Kubernetes 매니페스트, GitHub Actions 워크플로, 배포 가이드 문서 작성 |
 
-**배포**
-- 위 배포 자동화 전체 구성 — Dockerfile, Kubernetes 매니페스트, GitHub Actions 워크플로, 배포 가이드 문서 작성
-
-**AI 서버 · 모델 서빙**
-- **H200 GPU 서버**에 모델을 직접 설치 · 설정하고 서빙 환경 구성
-- **FastAPI** 로 이슈 접수 API 구성, CCTV 이슈를 AI가 다시 검토하는 **AI 검토(Agent)** 기능 개발
-
-**관제 도메인 (백엔드 + 프론트)**
-- 매장 · CCTV 등록/관리, CCTV 이슈 · 방문객 목록, 이상행동 유형코드 관리
-- 매장 캘린더(FullCalendar), 관리자/매장 메뉴 관리(드래그앤드롭 정렬, 사이드바를 DB 메뉴로 동적 구성)
-- **점주 대시보드** — 일별 · 시간대별 방문객, 일별 이슈, 유형별 이슈 비율 차트.
-  회원번호를 요청 파라미터가 아닌 쿠키 JWT에서 추출해 **다른 매장 데이터 조회(IDOR)를 차단**
-- 관제 대시보드 UI — 정상(그린) · 주의(앰버) · 위험(레드) 3단계 상태 체계, 데스크톱/모바일 반응형
-
-### 기술 스택
 `Spring Boot` `Spring Data JPA` `Oracle` `JWT` `Redis` `React 19` `TypeScript` `Vite` `Zustand` `FastAPI` `Python`
-`YOLOv5` `OpenCV` `PyTorch` `Jetson Nano` `Ollama` `LangChain` `LangGraph` `ChromaDB` `WebSocket`
+`YOLOv5` `OpenCV` `PyTorch` `Jetson Nano` `Ollama` `LangChain` `LangGraph` `ChromaDB` `BGE-M3` `WebSocket`
 `Docker` `Kubernetes(minikube)` `GitHub Actions` `GHCR`
 
 ---
 
-## 🌳 운영 중인 개인 서비스 — 유형숲 (foresttype.co.kr)
+<a id="foresttype"></a>
 
-> **[foresttype.co.kr](https://foresttype.co.kr) ・ 1인 기획 · 개발 · 배포 · 운영 ・ 2026 ・ 서비스 중**
+## 🌳 운영 중인 개인 서비스 — 유형숲
+
+> **[foresttype.co.kr](https://foresttype.co.kr) ・ 1인 기획 · 개발 · 배포 · 운영 ・ 2026 ・ 🟢 서비스 중**
 > 저장소는 운영 중인 서비스라 비공개입니다.
 
 유형 · 궁합 · 퀴즈 테스트를 1분 안에 하고 친구와 결과를 비교하는 테스트 플랫폼입니다.
 "수익이 나는 서비스를 직접 만들어 운영해 본다"를 목표로 도메인 구매부터 배포, 검색 등록, 홍보까지 혼자 진행했습니다.
 
-### 구조
+| 🧩 테스트 | 📖 읽을거리 | ✅ 채점 교차 검증 | ⚙️ 콘텐츠 추가 |
+|:---:|:---:|:---:|:---:|
+| **30여 종** | **20여 편** | **7,200건 · 차이 0건** | **재배포 없음** |
 
-```
-[ 브라우저 ] → Nginx(443, HTTPS) → Spring Boot(jar 1개) → JPA → Oracle
-                                     └ React 빌드 결과를 static에 포함해 함께 배포
+```mermaid
+flowchart LR
+    B["🌐 브라우저"] -->|HTTPS 443| N["Nginx"]
+    N --> S["Spring Boot (jar 1개)<br/>React 빌드 결과 포함"]
+    S -->|JPA| O[("Oracle")]
 ```
 
 `Spring Boot 3.5` `Java 17` `Spring Data JPA` `Oracle` `React 19` `TypeScript` `Nginx` `Docker Compose` `GitHub Actions`
@@ -234,8 +280,12 @@ git push(main) ──▶ GitHub Actions
 - **서버 재채점** — 점수표와 정답은 API로 내려보내지 않고, 제출된 답을 서버에서 다시 채점
 - **Java ↔ TypeScript 채점 로직 교차 검증** — 같은 규칙이 서버와 프론트 두 곳에 있어, 검증 도구로 7,200건을 대조해 결과 차이 0건 확인
 
-### 직접 구현한 기능
+<details>
+<summary><b>🔍 직접 구현한 기능 · 배포와 운영</b></summary>
 
+<br>
+
+**직접 구현한 기능**
 - **콘텐츠** — 테스트 30여 종(연애 · 심리 · 취미 · 직장 · 퀴즈 등), 읽을거리 20여 편, 결과별 상세 설명과 관련 테스트 추천
 - **참여 · 공유** — 궁합 보기, 오늘의 퀴즈(연속 참여 기록), 점수 도전장, 친구 비교방, 카카오톡 공유, 결과별 OG 이미지와 인스타 스토리용 이미지를 서버에서 생성
 - **관리자** — 테스트 편집 · 숨김, 배너 관리, 방문 통계 대시보드(퍼널 시각화)
@@ -243,25 +293,28 @@ git push(main) ──▶ GitHub Actions
 - **보안** — IP별 요청 제한, CSP 등 보안 헤더, CSRF 방어, 로그인 실패 잠금, 관리자 세션은 HttpOnly 쿠키 + PBKDF2
 - **SEO** — robots · sitemap, 검색 엔진 등록, 초기 HTML에 정적 콘텐츠를 서버에서 렌더링
 
-### 배포 · 운영
-
+**배포 · 운영**
 - **CI/CD** — 기능 브랜치 push → GitHub Actions 테스트 → main 병합 → 서버 배포 스크립트 자동 실행
 - **운영 대비** — 백업 스크립트와 서버 이전 절차 문서(환경 변수 · Nginx 설정 · Oracle Data Pump) 작성
 - **수익화 · 홍보** — 제휴 링크 적용, 광고 심사 대응(콘텐츠 보강 · 정책 페이지 정비), 인스타그램 릴스 제작 자동화(Python 영상 생성 스크립트)
 
-> 💡 실무에서 150여 개 사이트를 유지보수하며 배운 "운영 단계에서 비용이 되는 구조"를 처음부터 피하려고 한 프로젝트입니다.
+</details>
+
+> [!TIP]
+> 실무에서 150여 개 사이트를 유지보수하며 배운 "운영 단계에서 비용이 되는 구조"를 처음부터 피하려고 한 프로젝트입니다.
 > 콘텐츠 추가에 개발이 필요 없게 만든 것, 배포와 백업을 자동화한 것이 그 결과입니다.
 
 ---
 
-## 🧗 개인 프로젝트 — CLIMB:ON : 클라이밍 암장 검색 · 커뮤니티 · 스토어
+<a id="climbon"></a>
+
+## 🧗 개인 프로젝트 — CLIMB:ON
+### 클라이밍 암장 검색 · 커뮤니티 · 스토어
 
 > **1인 개발 ・ Spring Boot + React + FastAPI 3-티어 전체 ・ 2026**
 
 클라이밍 암장을 난이도 · 지역 · 시설로 검색하고, 커뮤니티와 장비 스토어, AI 추천까지 제공하는 플랫폼입니다.
 팀 프로젝트에서 익힌 구조를 **혼자서 처음부터 끝까지** 다시 만들어 보며 인증 · 결제 · AI 연동을 직접 설계했습니다.
-
-### 저장소
 
 | 저장소 | 구성 |
 |---|---|
@@ -269,13 +322,11 @@ git push(main) ──▶ GitHub Actions
 | [climb_react_v1](https://github.com/eong98/climb_react_v1) | 프론트엔드 (React 19 · TypeScript · Vite · Zustand) |
 | [climb_fastapi_v1](https://github.com/eong98/climb_fastapi_v1) | AI 서버 (FastAPI · LangChain · Ollama / OpenAI) |
 
-### 구조
-
-```
-React ──REST/JWT──▶ Spring Boot ──JDBC──▶ Oracle (테이블 20개)
-                        │  ▲
-                        ▼  │  서버 대 서버
-                     FastAPI : LLM · LangChain
+```mermaid
+flowchart LR
+    R["React"] -->|REST / JWT| S["Spring Boot"]
+    S -->|JDBC| O[("Oracle<br/>테이블 20개")]
+    S <-->|서버 대 서버| F["FastAPI<br/>LLM · LangChain"]
 ```
 
 **React는 AI 서버를 직접 호출하지 않고 항상 Spring을 거칩니다.**
@@ -285,24 +336,18 @@ React ──REST/JWT──▶ Spring Boot ──JDBC──▶ Oracle (테이블 
 
 ### 핵심 설계
 
-**1. 난이도 정규화** — 암장마다 V등급 · YDS · French · 색상 난이도를 제각각 써서 "내 수준에 맞는 암장"을 검색할 수 없는 문제를,
-네 가지 체계를 **0~100 점수 하나로 환산**해 범위 검색이 가능하도록 해결했습니다.
-표시값(문자)과 정렬값(숫자)을 분리 저장하고, 저장값은 항상 서버가 계산합니다.
+| 주제 | 문제 → 해결 |
+|---|---|
+| **난이도 정규화** | 암장마다 V등급 · YDS · French · 색상 난이도를 제각각 써서 수준별 검색이 불가능 → 네 가지 체계를 **0~100 점수 하나로 환산**해 범위 검색. 표시값(문자)과 정렬값(숫자)을 분리 저장하고, 저장값은 항상 서버가 계산 |
+| **LLM 역할 분리** | 통계 계산은 Python 코드가, **해석과 코칭 문장만 LLM이** 담당 → 숫자를 지어내는 문제 방지 |
+| **장애 격리** | 모든 AI 기능에 **규칙 기반 대체 로직** → LLM이 없어도 정상 응답. LLM 제공자(Ollama ↔ OpenAI)를 환경 변수 하나로 전환 |
+| **인증** | 액세스 + 리프레시 토큰, 재발급 시 기존 토큰을 폐기하는 회전 방식(RTR). axios 인터셉터로 401 발생 시 자동 재발급 후 원래 요청 재시도 |
+| **데이터 설계** | 암장 검색은 `EXISTS` 서브쿼리로 JOIN 중복 행에 의한 페이징 오류 방지 · 평점/리뷰 수 반정규화 후 재집계 · 주문 시점 상품명/가격 스냅샷 저장 |
 
-**2. LLM 역할 분리와 장애 격리**
-- 통계 계산은 Python 코드가, **해석과 코칭 문장만 LLM이** 담당 → 숫자를 지어내는 문제 방지
-- 모든 AI 기능에 **규칙 기반 대체 로직**을 두어 LLM이 없어도 정상 응답
-- LLM 제공자(Ollama ↔ OpenAI)를 환경 변수 하나로 전환
+<details>
+<summary><b>🔍 주요 기능</b></summary>
 
-**3. 인증** — 액세스 토큰 + 리프레시 토큰, 재발급 시 기존 토큰을 폐기하는 회전 방식(RTR).
-프론트는 axios 인터셉터로 401 발생 시 자동 재발급 후 원래 요청을 재시도합니다.
-
-**4. 데이터 설계**
-- 암장 검색은 `EXISTS` 서브쿼리 사용 (JOIN 시 중복 행으로 페이징 건수가 어긋나는 문제 방지)
-- 평점 · 리뷰 수는 집계 컬럼으로 반정규화하고 리뷰 변경 시 재집계
-- 주문 시점의 상품명 · 가격을 주문 상세에 복사 저장(스냅샷)해, 이후 상품이 바뀌어도 주문 내역이 유지
-
-### 주요 기능
+<br>
 
 - **암장 검색** — 난이도 범위, 지역, 유형, 시설, 영업 중 필터 / 상세(난이도 구성, 영업시간, 리뷰, AI 리뷰 요약)
 - **AI** — 자연어 검색(문장을 검색 조건으로 구조화), Q&A 챗봇, 리뷰 요약 · 감성 분석, 등반일지 실력 분석 리포트, 암장 · 장비 추천
@@ -311,14 +356,29 @@ React ──REST/JWT──▶ Spring Boot ──JDBC──▶ Oracle (테이블 
 - **마이페이지** — 등반일지, 월별 추이 · 난이도별 완등 분포 그래프
 - **관리자** — 암장 · 회원 · 게시글 · 상품 · 주문 · 공지 관리
 
+</details>
+
 `Spring Boot 3.5` `Java 21` `Spring Security` `JWT` `JPA` `Oracle` `React 19` `TypeScript` `FastAPI` `LangChain` `Ollama` `OpenAI API` `토스페이먼츠`
 
 ---
 
-## 💼 실무 프로젝트 (피아트SID, 2022.08 ~ 2025.07)
+<a id="work"></a>
+
+## 💼 실무 프로젝트 — 피아트SID (2022.08 ~ 2025.06)
 
 웹에이전시에서 **고객사 웹 서비스 신규 구축 20여 건**과 **누적 150여 개 사이트 유지보수**를 병행했습니다.
 아래는 대표 6건이며, 대부분 **현재까지 실제 서비스로 운영 중인 사이트**입니다.
+
+| 프로젝트 | 분야 | 역할 | 핵심 |
+|---|---|:---:|---|
+| [🛒 SEKMALL](#sekmall) | B2B 쇼핑몰 | 메인 단독 | 이카운트 ERP 연동 · 정책 데이터 구조 |
+| [🛍️ 더푸짐](#deopujim) | B2C 쇼핑몰 | 메인 단독 | 간편 로그인 · 알림톡 중복 발송 방지 |
+| [🧠 한국심리학회](#kpa) | 학회 (회원 5~6만) | 서브 | 등급 · 분과 · 회비 분리 설계 |
+| [⚾ 명지전문대 KBO 야구심판](#mjc) | 교육 플랫폼 | 메인 | 기수 · 정원 관리 · 수료증 발급 |
+| [🎓 스펙트럼KU](#spectrumku) | 교육 + 국내외 결제 | 메인 | 이니시스 + PayPal · PG 공통 인터페이스 |
+| [🏢 티케이엘리베이터 IGAD](#tkek) | 외부 시스템 연동 | 담당 | PHP 8.3 전환 중 SOAP 오류 해결 |
+
+<a id="sekmall"></a>
 
 ### 🛒 SEKMALL — B2B 쇼핑몰 구축
 **[sekmall.com](https://sekmall.com) ・ 메인 담당(단독) ・ 상용 서비스**
@@ -330,7 +390,7 @@ React ──REST/JWT──▶ Spring Boot ──JDBC──▶ Oracle (테이블 
 
 `PHP` `MySQL` `jQuery` `AJAX` `이카운트 ERP`
 
----
+<a id="deopujim"></a>
 
 ### 🛍️ 더푸짐 — B2C 쇼핑몰 구축
 **deopujim.com *(호스팅 종료)* ・ 메인 담당(단독)**
@@ -341,7 +401,7 @@ React ──REST/JWT──▶ Spring Boot ──JDBC──▶ Oracle (테이블 
 
 `PHP` `MySQL` `카카오/네이버 로그인` `카카오 알림톡`
 
----
+<a id="kpa"></a>
 
 ### 🧠 한국심리학회 — 회원 · 회비 · 결제 시스템
 **[koreanpsychology.or.kr](https://koreanpsychology.or.kr) ・ 서브 담당 ・ 상용 서비스**
@@ -353,7 +413,7 @@ React ──REST/JWT──▶ Spring Boot ──JDBC──▶ Oracle (테이블 
 
 `PHP` `MySQL` `결제 API`
 
----
+<a id="mjc"></a>
 
 ### ⚾ 명지전문대 KBO 야구심판 양성과정 — 교육 플랫폼
 **[baseball.mjc.ac.kr](https://baseball.mjc.ac.kr) ・ 메인 담당 ・ 상용 서비스**
@@ -364,7 +424,7 @@ React ──REST/JWT──▶ Spring Boot ──JDBC──▶ Oracle (테이블 
 
 `PHP` `MySQL`
 
----
+<a id="spectrumku"></a>
 
 ### 🎓 스펙트럼KU — 교육 플랫폼 + 국내외 결제
 **[spectrumku.com](https://spectrumku.com) ・ 메인 담당 ・ 상용 서비스**
@@ -376,27 +436,60 @@ React ──REST/JWT──▶ Spring Boot ──JDBC──▶ Oracle (테이블 
 
 `PHP` `MySQL` `이니시스` `PayPal API`
 
----
+<a id="tkek"></a>
 
 ### 🏢 티케이엘리베이터코리아 IGAD — SOAP 기반 CAD 연동
 **igad-dev.tkek.co.kr ・ 담당**
 
-**상황** — PHP 5.x → 8.3 마이그레이션 작업 중 SOAP 통신 오류가 다수 발생
-
-**행동** — 서버 · 자사 코드 · 외부 통신 구간으로 원인 범위를 나눠 확인한 결과,
-자사 코드가 아닌 외부 CAD 업체 측 통신 규격 문제로 판단.
-추정에서 멈추지 않고 업체와 회의를 진행해 규격을 맞추는 방향으로 합의
-
-**결과** — 마이그레이션 완료 및 연동 정상화.
-원인 범위를 먼저 좁히는 접근과 외부 업체와의 기술 커뮤니케이션을 경험
+| 상황 | 행동 | 결과 |
+|---|---|---|
+| PHP 5.x → 8.3 마이그레이션 작업 중 SOAP 통신 오류가 다수 발생 | 서버 · 자사 코드 · 외부 통신 구간으로 원인 범위를 나눠 확인 → 외부 CAD 업체 측 통신 규격 문제로 판단. 추정에서 멈추지 않고 업체와 회의를 진행해 규격을 맞추는 방향으로 합의 | 마이그레이션 완료 및 연동 정상화. 원인 범위를 먼저 좁히는 접근과 외부 업체와의 기술 커뮤니케이션을 경험 |
 
 `PHP 8.3` `SOAP` `외부 시스템 연동`
 
 ---
 
-## 🎓 교육
+<a id="stack"></a>
+
+## 🛠️ 기술 스택
+
+### 현재 주력 — Backend + AI
+
+| 구분 | 내용 |
+|---|---|
+| **Backend** | Java 17 · 21, Spring Boot 3.5, Spring Data JPA, Spring Security, JWT, Redis, Oracle, FastAPI, WebSocket |
+| **Frontend** | React 19, TypeScript, Vite, Zustand, Axios |
+| **AI / LLM** | Python, Ollama, OpenAI API, LangChain, LangGraph, RAG(ChromaDB · BGE-M3), Tool Calling, Prompt Engineering |
+| **Vision / Edge AI** | YOLOv5, OpenCV, PyTorch, NVIDIA Jetson Nano, 객체 추적기 직접 구현 |
+| **모델 운영** | H200 GPU 서버에 모델 직접 설치 · 설정 후 서빙, LLM 제공자 전환 구조(Ollama ↔ OpenAI) |
+| **DevOps** | Docker, Docker Compose, Kubernetes(minikube), GitHub Actions(CI/CD), GHCR, Nginx(HTTPS), 가비아 클라우드(VPC · 서버 · 스토리지) |
+| **설계 · 리딩** | 요구사항 정의, ERD 설계, 도메인 분리, 팀 역할 분담, Agile 기반 일정 관리 |
+
+### 실무 기반 — 웹 서비스 개발 · 운영 3년
+
+| 구분 | 내용 |
+|---|---|
+| **Backend** | PHP 5.x ~ 8.3, MySQL, REST API, SOAP |
+| **Frontend** | JavaScript, jQuery, AJAX, HTML5, CSS3 |
+| **Server** | Linux, Apache, SSL 인증서, 서버 운영 · 장애 대응 (20여 대) |
+| **결제** | 이니시스, 토스페이, PayPal |
+| **ERP** | 이카운트 ERP, SAP ERP |
+| **인증 / 알림 / 통계** | 네이버 · 카카오 로그인, 카카오 알림톡, SMS, Google Analytics Data API |
+
+---
+
+<a id="edu"></a>
+
+## 🎓 교육 · 수상 · 자격증
+
+### 교육
 
 **솔데스크 — 가비아 g클라우드 기반 그룹웨어 개발자 양성과정 6회차** (2026.04 ~ 2026.10) · 🏆 **최우수상 수료**
+
+<details>
+<summary><b>커리큘럼 펼쳐 보기</b></summary>
+
+<br>
 
 1. JAVA 프로그래밍 — OOP, 클래스/메서드, 파일 I/O 및 CSV 처리
 2. DBMS 설계 및 최적화 — SQL, 트랜잭션 관리, 데이터 분석 쿼리
@@ -405,21 +498,19 @@ React ──REST/JWT──▶ Spring Boot ──JDBC──▶ Oracle (테이블 
 5. 프롬프트 엔지니어링과 ChatGPT 통합 — STT, GPT 스트리밍 응답, LLM 활용
 6. g클라우드 실무 — VPC, 서버 설정, Docker 및 컨테이너 관리, 클라우드 DB/스토리지
 7. g클라우드 Advanced — 서버 모니터링, 보안 설정, 자동화 스크립트, CDN
-8. Team 프로젝트 — Agile 설계, GitHub Actions CI/CD, Spring Boot·JPA·OpenAI 연동, Docker 배포
+8. Team 프로젝트 — Agile 설계, GitHub Actions CI/CD, Spring Boot · JPA 연동, Docker 배포
+
+</details>
 
 **그린컴퓨터아카데미 — UI/UX 웹디자인 · 웹퍼블리셔 과정** (2021.09 ~ 2022.02)
 
----
-
-## 🏆 수상
+### 수상
 
 | 수상일 | 내용 | 수여기관 |
 |---|---|---|
-| 2026.10.20 | **최우수상** — 고용노동부 주관 직업능력개발훈련 [가비아] g클라우드 기반의 그룹웨어 개발자 양성과정 6회차, 우수한 성과로 수료 | (주)솔데스크 |
+| 2026.10.20 | 🏆 **최우수상** — 고용노동부 주관 직업능력개발훈련 [가비아] g클라우드 기반의 그룹웨어 개발자 양성과정 6회차, 우수한 성과로 수료 | (주)솔데스크 |
 
----
-
-## 📜 자격증
+### 자격증
 
 | 취득일 | 자격증 | 발급기관 |
 |---|---|---|
@@ -427,22 +518,25 @@ React ──REST/JWT──▶ Spring Boot ──JDBC──▶ Oracle (테이블 
 | 2026.09 | 정보처리산업기사 | 한국산업인력공단 |
 | 2026.09 | SQL 개발자 (SQLD) | 한국데이터산업진흥원 |
 | 2022.03 | 웹디자인개발기능사 | 한국산업인력공단 |
-| 2016.09 | 전자기능사 | 한국산업인력공단 |
+| 2016.07 | 전자기능사 | 한국산업인력공단 |
 
 **학력** — 학점은행제 정보처리학과 재학 중 (2026.08 ~) · 서울전자고등학교 전자과 졸업
 
 ---
+
+<a id="maintenance"></a>
 
 ## 🔧 유지보수 담당 사이트
 
 3년간 **누적 150여 개사 / 300여 개 도메인**의 웹 서비스 운영과 유지보수를 담당했습니다.
 서버 환경 · PHP 버전 · 개발사가 모두 달라, 낯선 코드베이스를 빠르게 파악하고 대응하는 경험을 쌓았습니다.
 
-**담당 업무**
-- Linux / Apache 웹 서버 20여 대 운영, SSL 인증서 설치 및 갱신
-- 서비스 장애 발생 시 로그 · 환경 분석을 통한 원인 파악 및 조치
-- PHP 5.x → 8.3 버전 마이그레이션 다수 수행 (Deprecated 함수 대응, 호환성 검증)
-- 고객사 요구사항 분석을 통한 기능 개선 및 재개발
+| 담당 업무 | |
+|---|---|
+| 🖥️ 서버 운영 | Linux / Apache 웹 서버 20여 대 운영, SSL 인증서 설치 및 갱신 |
+| 🚨 장애 대응 | 서비스 장애 발생 시 로그 · 환경 분석을 통한 원인 파악 및 조치 |
+| ⬆️ 마이그레이션 | PHP 5.x → 8.3 버전 마이그레이션 다수 수행 (Deprecated 함수 대응, 호환성 검증) |
+| 🔁 기능 개선 | 고객사 요구사항 분석을 통한 기능 개선 및 재개발 |
 
 ### 주요 고객사
 
